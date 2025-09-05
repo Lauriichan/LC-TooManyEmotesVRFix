@@ -1,0 +1,11 @@
+{
+  "name": "TooManyEmotesVRFix",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Lauriichan/LC-TooManyEmotesVRFix",
+  "description": "Fixes incompatiblity between TooManyEmotes and LethalCompanyVR 1.4.0",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100",
+    "DaXcess-LethalCompanyVR-1.4.0",
+    "FlipMods-TooManyEmotes-2.3.10"
+  ]
+}
